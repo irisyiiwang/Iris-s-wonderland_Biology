@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>介壽國中數理資優班</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Inter','Noto Sans TC',sans-serif;
+      background:#07111f;
+      color:white;
+      line-height:1.7;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    header{
+      position:fixed;
+      width:100%;
+      top:0;
+      z-index:1000;
+      background:rgba(7,17,31,0.82);
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid rgba(255,255,255,0.08);
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 0;
+    }
+
+    .logo{
+      font-size:1.2rem;
+      font-weight:700;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:28px;
+    }
+
+    .nav-links a{
+      color:#dce9ff;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .nav-links a:hover{
+      color:#57d8ff;
+    }
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      background:
+      linear-gradient(rgba(4,11,22,0.75),rgba(4,11,22,0.88)),
+      url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=1400&auto=format&fit=crop') center/cover;
+    }
+
+    .hero-content{
+      max-width:700px;
+    }
+
+    .hero h1{
+      font-size:4rem;
+      line-height:1.2;
+      margin-bottom:24px;
+    }
+
+    .hero p{
+      color:#dbe7ff;
+      margin-bottom:35px;
+      font-size:1.1rem;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 28px;
+      background:#48d3ff;
+      color:#07111f;
+      border-radius:999px;
+      font-weight:700;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:translateY(-3px);
+    }
+
+    section{
+      padding:110px 0;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:60px;
+    }
+
+    .section-title h2{
+      font-size:2.6rem;
+      margin-bottom:16px;
+    }
+
+    .section-title p{
+      color:#a7bdd7;
+      max-width:700px;
+      margin:auto;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:28px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.04);
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:24px;
+      overflow:hidden;
+      transition:0.35s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      border-color:#4ad6ff;
+    }
+
+    .card img{
+      width:100%;
+      height:260px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:28px;
+    }
+
+    .card h3{
+      margin-bottom:12px;
+      color:#59d7ff;
+    }
+
+    .timeline{
+      display:grid;
+      gap:24px;
+    }
+
+    .timeline-item{
+      background:#0d1d34;
+      padding:32px;
+      border-radius:22px;
+      border-left:5px solid #54d8ff;
+    }
+
+    .timeline-item h3{
+      color:#61dcff;
+      margin-bottom:10px;
+    }
+
+    .contact{
+      background:linear-gradient(145deg,#0d1d34,#152b4c);
+      padding:50px;
+      border-radius:30px;
+      text-align:center;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px 0;
+      border-top:1px solid rgba(255,255,255,0.08);
+      color:#9fb5cf;
+    }
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:2.6rem;
+      }
+
+      .nav-links{
+        display:none;
+      }
+
+      .section-title h2{
+        font-size:2rem;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">介壽國中數理資優班</div>
+
+      <div class="nav-links">
+        <a href="#about">關於我們</a>
+        <a href="#courses">課程特色</a>
+        <a href="#research">學生成果</a>
+        <a href="#contact">聯絡資訊</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+
+      <h1>
+        探索未知<br>
+        培養未來科學人才
+      </h1>
+
+      <p>
+        臺北市介壽國中數理資優班以探究式學習、
+        科學研究與跨域整合為核心，
+        培養具備創新與實踐能力的未來人才。
+      </p>
+
+      <a href="#research" class="btn">查看學生成果</a>
+
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>關於數理資優班</h2>
+
+      <p>
+        結合 STEM、AI科技、科學探究與專題研究，
+        提供學生多元且具挑戰性的學習環境。
+      </p>
+    </div>
+
+    <div class="grid">
+
+      <div class="card">
+        <div class="card-content">
+          <h3>教育理念</h3>
+          <p>
+            培養學生具備自主探究、邏輯思考、
+            問題解決與創新實踐能力。
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-content">
+          <h3>課程特色</h3>
+          <p>
+            強調實驗操作、專題研究、
+            發表能力與跨域整合學習。
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="courses">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>課程規劃</h2>
+
+      <p>
+        透過分階段課程建立完整研究能力與科學素養。
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <h3>七年級｜探究基礎</h3>
+        <p>
+          科學方法、實驗操作、顯微觀察、
+          STEM探究與資料整理。
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>八年級｜專題研究</h3>
+        <p>
+          生物探究、海洋研究、
+          AI科技應用與環境調查。
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>九年級｜成果發表</h3>
+        <p>
+          科展研究、論文撰寫、
+          簡報訓練與成果展示。
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="research">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>學生成果與課堂發表</h2>
+
+      <p>
+        透過真實探究與專題研究，
+        展現學生的科學素養與表達能力。
+      </p>
+    </div>
+
+    <div class="grid">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="card-content">
+          <h3>海洋生物專題發表</h3>
+
+          <p>
+            學生進行渦蟲與海洋生態主題探究，
+            培養口頭表達與研究能力。
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1532187643603-ba119ca4109e?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="card-content">
+          <h3>生物分類與比較研究</h3>
+
+          <p>
+            透過軟骨魚與硬骨魚比較分析，
+            建立學生科學統整能力。
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1511174511562-5f7f18b874f8?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="card-content">
+          <h3>脊椎動物探究</h3>
+
+          <p>
+            以課堂發表與圖像分析方式，
+            建立生物學基礎概念。
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+
+    <div class="contact">
+      <h2>聯絡資訊</h2>
+
+      <br>
+
+      <p>臺北市立介壽國民中學 數理資優班</p>
+      <p>地址：臺北市松山區延壽街401號</p>
+      <p>電話：(02) 2767-4496</p>
+      <p>Email：gifted@csjh.tp.edu.tw</p>
+
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 臺北市立介壽國民中學數理資優班
+</footer>
+
+</body>
+</html>
